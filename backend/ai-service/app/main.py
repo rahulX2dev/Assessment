@@ -15,8 +15,6 @@ from app.logging_setup import configure_logging
 from app.routers import analytics, assistant, jobs, ocr
 from app.services import jobs as job_service
 
-import utils.transport
-import utils.session
 settings = get_settings()
 configure_logging(settings.log_level)
 log = logging.getLogger(__name__)
